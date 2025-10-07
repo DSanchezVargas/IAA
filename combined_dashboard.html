@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Sistema Predictivo</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    margin-bottom: 30px;
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.metric-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.metric {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.metric-value {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 Sistema Predictivo de Videojuegos</h1>
+            <p class="subtitle">IA y Big Data para la predicción de tendencias en la industria de videojuegos</p>
+        </header>
+
+        <!-- Aquí se puede agregar más contenido o métricas dinámicas -->
+        <div id="dashboard-content">
+            <p>Bienvenido al sistema de predicción. Las métricas se actualizarán dinámicamente.</p>
+        </div>
+    </div>
+
+    <script>
+        // dashboard.js
+
+console.log('Dashboard inicializando...');
+
+document.addEventListener('DOMContentLoaded', function() {
+    console.log('✓ Dashboard cargado correctamente');
+    
+    // Aquí iría la lógica del dashboard
+    updateMetrics();
+});
+
+function updateMetrics() {
+    // Actualizar métricas dinámicamente
+    console.log('Actualizando métricas...');
+}
+
+    </script>
+</body>
+</html>
